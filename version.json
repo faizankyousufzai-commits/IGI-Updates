@@ -3,7 +3,7 @@
   "changelog": "New Misson added - Mission 17",
   "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.1/update.zip",
   "size": 91891166,
-  "apk_version_code": 10,
-  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.9/Project-IGI-Launcher-v5.9.apk",
-  "apk_changelog": "Update fix: ab update lagne ke baad dobara update available nahi ayega. License key system bhi shamil hai."
+  "apk_version_code": 11,
+  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.10/Project-IGI-Launcher-v5.10.apk",
+  "apk_changelog": "Install fix: settings me allow kar ke wapas ane par INSTALL button gayab nahi hoga."
 }
