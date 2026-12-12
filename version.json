@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "changelog": "Initial release - Project IGI Android v0.5.0 with launcher",
-  "download_url": "",
-  "size": 0
+  "version": "1.1",
+  "changelog": "New Misson added - Mission 17",
+  "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.1/update.zip",
+  "size": 12345678
 }
