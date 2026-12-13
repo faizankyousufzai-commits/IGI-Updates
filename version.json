@@ -3,9 +3,9 @@
   "changelog": "Mission 15 intro voice added",
   "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.3/update.zip",
   "size": 507101,
-  "apk_version_code": 19,
-  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.12/Project-IGI-Launcher-v5.12.apk",
-  "apk_changelog": "Notification progress aur background download add hai. Screen off par bhi download chalta rahega.",
+  "apk_version_code": 20,
+  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.13/Project-IGI-Launcher-v5.13.apk",
+  "apk_changelog": "Updates list add hai. Check for Updates par saare updates dikhenge, jo chaho download karo.",
   "updates": [
     {"version": "1.3", "changelog": "Mission 15 intro voice added", "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.3/update.zip", "size": 507101},
     {"version": "1.2", "changelog": "New Missons and Fix", "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.2/update.zip", "size": 95655060},
