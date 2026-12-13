@@ -5,5 +5,19 @@
   "size": 91891166,
   "apk_version_code": 19,
   "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.12/Project-IGI-Launcher-v5.12.apk",
-  "apk_changelog": "Notification progress aur background download add hai. Screen off par bhi download chalta rahega."
+  "apk_changelog": "Notification progress aur background download add hai. Screen off par bhi download chalta rahega.",
+  "updates": [
+    {
+      "version": "1.2",
+      "changelog": "New Missons and Fix",
+      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.2/update.zip",
+      "size": 95655060
+    },
+    {
+      "version": "1.1",
+      "changelog": "New Misson added - Mission 17",
+      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.1/update.zip",
+      "size": 91891166
+    }
+  ]
 }
