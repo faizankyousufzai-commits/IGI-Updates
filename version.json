@@ -3,7 +3,7 @@
   "changelog": "New Missons and Fix",
   "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.2/update.zip",
   "size": 91891166,
-  "apk_version_code": 11,
-  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.10/Project-IGI-Launcher-v5.10.apk",
-  "apk_changelog": "Install fix: settings me allow kar ke wapas ane par INSTALL button gayab nahi hoga."
+  "apk_version_code": 19,
+  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.12/Project-IGI-Launcher-v5.12.apk",
+  "apk_changelog": "Notification progress aur background download add hai. Screen off par bhi download chalta rahega."
 }
