@@ -7,8 +7,17 @@
   "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.15/Project-IGI-Launcher-v5.15.apk",
   "apk_changelog": "Touch controls update: naye claw buttons, sirf gameplay me dikhenge.",
   "updates": [
-    {"version": "1.3", "changelog": "Mission 15 intro voice added", "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.3/update.zip", "size": 507101},
-    {"version": "1.2", "changelog": "New Missons and Fix", "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.2/update.zip", "size": 95655060},
-    {"version": "1.1", "changelog": "New Misson added - Mission 17", "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.1/update.zip", "size": 91891166}
+    {
+      "version": "1.4",
+      "changelog": "All fixes - Added Mission 18",
+      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.4/update.zip",
+      "size": 113193120
+    },
+    {
+      "version": "1.2",
+      "changelog": "New Missons and Fix",
+      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.2/update.zip",
+      "size": 95655060
+    }
   ]
 }
