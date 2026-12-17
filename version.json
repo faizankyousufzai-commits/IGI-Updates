@@ -3,9 +3,9 @@
   "changelog": "Chapter 2 - Mission 18 and 19",
   "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.5/update.zip",
   "size": 54336947,
-  "apk_version_code": 38,
-  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v5.15/Project-IGI-Launcher-v5.15.apk",
-  "apk_changelog": "Touch controls update: naye claw buttons, sirf gameplay me dikhenge.",
+  "apk_version_code": 56,
+  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v2.0/Project-IGI-Launcher-v2.0.apk",
+  "apk_changelog": "Chapter 1/2 gyro cheat update.",
   "updates": [
     {
       "version": "1.5",
