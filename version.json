@@ -6,6 +6,9 @@
   "apk_version_code": 56,
   "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v2.0/Project-IGI-Launcher-v2.0.apk",
   "apk_changelog": "Chapter 1/2 gyro cheat update.",
+  "exe_version_code": 2,
+  "exe_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/exe-v2/IGI-Launcher.exe",
+  "exe_changelog": "Chapter 1 and Chapter 2 system",
   "updates": [
     {
       "version": "1.5",
@@ -27,3 +30,4 @@
     }
   ]
 }
+
