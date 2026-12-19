@@ -1,8 +1,8 @@
 {
-  "version": "1.5",
-  "changelog": "Chapter 2 - Mission 18 and 19",
-  "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.5/update.zip",
-  "size": 54176104,
+  "version": "1.6",
+  "changelog": "Chapter 2 - Mission 20",
+  "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.6/update.zip",
+  "size": 32129511,
   "apk_version_code": 56,
   "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v2.0/Project-IGI-Launcher-v2.0.apk",
   "apk_changelog": "Chapter 1/2 gyro cheat update.",
@@ -10,6 +10,12 @@
   "exe_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/exe-v2/IGI-Launcher.exe",
   "exe_changelog": "Chapter 1 and Chapter 2 system",
   "updates": [
+    {
+      "version": "1.6",
+      "changelog": "Chapter 2 - Mission 20",
+      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.6/update.zip",
+      "size": 32129511
+    },
     {
       "version": "1.5",
       "changelog": "Chapter 2 - Mission 18 and 19",
@@ -30,4 +36,3 @@
     }
   ]
 }
-
