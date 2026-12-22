@@ -1,38 +1,44 @@
 {
-  "version": "1.6",
-  "changelog": "Chapter 2 - Mission 20",
-  "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.6/update.zip",
-  "size": 32129511,
-  "apk_version_code": 56,
-  "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v2.0/Project-IGI-Launcher-v2.0.apk",
-  "apk_changelog": "Chapter 1/2 gyro cheat update.",
-  "exe_version_code": 2,
-  "exe_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/exe-v2/IGI-Launcher.exe",
-  "exe_changelog": "Chapter 1 and Chapter 2 system",
-  "updates": [
-    {
-      "version": "1.6",
-      "changelog": "Chapter 2 - Mission 20",
-      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.6/update.zip",
-      "size": 32129511
-    },
-    {
-      "version": "1.5",
-      "changelog": "Chapter 2 - Mission 18 and 19",
-      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.5/update.zip",
-      "size": 54176104
-    },
-    {
-      "version": "1.4",
-      "changelog": "All fixes - Added Mission 18",
-      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.4/update.zip",
-      "size": 113193120
-    },
-    {
-      "version": "1.2",
-      "changelog": "New Missons and Fix",
-      "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.2/update.zip",
-      "size": 95655060
-    }
-  ]
+    "apk_changelog": "Chapter 1/2 gyro cheat update.",
+    "apk_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/apk-v2.0/Project-IGI-Launcher-v2.0.apk",
+    "apk_version_code": 56,
+    "changelog": "Chapter 2 - Mission 21 Temple of the Veil + AK-12 + PSG-1SD + HUD + Grass/Rock + Ground Fix",
+    "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v2.0/update.zip",
+    "exe_changelog": "Chapter 1 and Chapter 2 system",
+    "exe_download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/exe-v2/IGI-Launcher.exe",
+    "exe_version_code": 2,
+    "size": 52561578,
+    "updates": [
+        {
+            "changelog": "Chapter 2 - Mission 21 Temple of the Veil + AK-12 + PSG-1SD + HUD + Grass/Rock + Ground Fix",
+            "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v2.0/update.zip",
+            "size": 52561578,
+            "version": "2.0"
+        },
+        {
+            "changelog": "Chapter 2 - Mission 20",
+            "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.6/update.zip",
+            "size": 32129511,
+            "version": "1.6"
+        },
+        {
+            "changelog": "Chapter 2 - Mission 18 and 19",
+            "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.5/update.zip",
+            "size": 54176104,
+            "version": "1.5"
+        },
+        {
+            "changelog": "All fixes - Added Mission 18",
+            "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.4/update.zip",
+            "size": 113193120,
+            "version": "1.4"
+        },
+        {
+            "changelog": "New Missons and Fix",
+            "download_url": "https://github.com/faizankyousufzai-commits/IGI-Updates/releases/download/v1.2/update.zip",
+            "size": 95655060,
+            "version": "1.2"
+        }
+    ],
+    "version": "2.0"
 }
